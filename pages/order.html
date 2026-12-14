@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../images/svg/Logo.svg" alt="">
+                </a>
+            </div>
+
+            <div class="navigation">
+                <nav>
+                    <div class="dropdown">
+                        <a class="dropbtn" href="../pages/catalog/catalog.html">Каталог</a>
+                        <div class="dropdown-content">
+                            <a href="../pages/catalog/catalog.html">Игры</a>
+                            <a href="../pages/catalog/catalog.html">Одежда</a>
+                            <a href="../pages/catalog/catalog.html">Диковинки</a>
+                            <a href="../pages/catalog/catalog.html">Фигурки</a>
+                        </div>
+                    </div>
+
+                    <a href="../pages/we.html">О нас</a>
+                    <a href="../pages/contacts.html">Контакты</a>
+                </nav>
+            </div>
+
+            <div class="users">
+                <a href="../pages/catalog/catalog.html"><img src="../images/svg/search.svg" alt="" width="20px"></a>
+
+                <a href="../pages/profile/profile.html"> <!--Профиль-->
+                    <img src="../images/svg/user.svg" alt="Профиль" width="20px">
+                </a>
+
+                <a href="../pages/profile/cart.html"> <!--Корзина-->
+                    <img src="../images/svg/cart.svg" alt="Корзина" width="20px">
+                </a>
+
+            </div>
+        </header>
+
+
+
+
+
+
+        <main>
+            <section class="hello">
+                <h1>Оформление заказа</h1>
+            </section>
+
+            <section class="order_form_sec">
+                <form action="" class="order_form">
+                    <div class="form_block">
+                        <div class="block_title">
+                            <h2>Контактные данные</h2>
+                        </div>
+
+                        <div class="field fullname_t">
+                            <label for="fullname">ФИО *</label>
+                            <input type="text" id="fullname" placeholder="Иванов Иван Иванович" required>
+                        </div>
+
+                        <div class="field_info">
+                            <div class="field">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" placeholder="example@gmail.com" required>
+                            </div>
+                            <div class="field">
+                                <label for="phone">Телефон *</label>
+                                <input type="tel" id="phone" placeholder="+7 (999) 123-45-67" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form_block">
+                        <div class="block_title">
+                            <h2>Доставка</h2>
+                        </div>
+
+                        <div class="delivery_info">
+                            <p>Доставка по России</p>
+                            <p>От 300р, 2-7 дней</p>
+                        </div>
+                    </div>
+
+                    <a href="" class="btn_submit">
+                        Перейти к оплате ->
+                    </a>
+                </form>
+
+                <aside class="order_summary">
+                    <h2>Ваш заказ</h2>
+
+                    <div class="order_items">
+                        <div class="order_item">
+                            <img src="../images/products/Bloodborne-maria/ledy-maria-front.jpeg" alt="">
+                            <div class="item_detayls">
+                                <p>Фигурка Bloodborne...</p>
+                                <p class="item_price">3200р</p>
+                            </div>
+                        </div>
+
+                        <div class="order_item">
+                            <img src="../images/products/Warhammer-cloth/warhammer-cloth-main.webp" alt="">
+                            <div class="item_detayls">
+                                <p>Футболка Warhammer...</p>
+                                <p class="item_price">1510р</p>
+                            </div>
+                        </div>
+
+                        <div class="order_total">
+                            <p class="total_text">Итого:</p>
+                            <p class="total_price">4710р</p>
+                        </div>
+
+                        <div class="promocode_box">
+                            <input type="text" placeholder="Промокод">
+                            <button>Применить</button>
+                        </div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+
+
+
+
+
+
+        <footer>
+            <div class="logof">
+                <img src="./images/svg/Logo.svg" alt="">
+            </div>
+
+            <div class="ftext">
+                <ul>
+                    <li>
+                        <a href="">Доставка</a>
+                    </li>
+                    <li>
+                        <a href="">Контакты</a>
+                    </li>
+                    <li>
+                        <a href="">Политика конфиденциальности</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="ficons">
+                <ul>
+                <li>
+                    <a href="">
+                        <img src="./images/svg/telegram.svg" alt="">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="">
+                        <img src="./images/svg/youtube.svg" alt="">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="">
+                        <img src="./images/svg/instagram.svg" alt="">
+                    </a>
+                </li>
+            </ul>
+            </div> 
+        </footer>
+    </div>
+</body>
+
+</html>
